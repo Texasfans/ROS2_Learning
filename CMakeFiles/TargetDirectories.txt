@@ -1,0 +1,3 @@
+/home/coolorg/charpt1/CMakeFiles/learn_cmake.dir
+/home/coolorg/charpt1/CMakeFiles/edit_cache.dir
+/home/coolorg/charpt1/CMakeFiles/rebuild_cache.dir
